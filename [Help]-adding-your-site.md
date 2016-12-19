@@ -1,4 +1,4 @@
-# [Help] adding your site
+
 
 To add your site, we need access to the API for this you need to install "[XENFORO RESET API](https://github.com/Contex/XenAPI)" in the directory of your site
 
